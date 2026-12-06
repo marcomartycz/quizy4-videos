@@ -31,7 +31,7 @@ Bisher geplante Uploads ansehen und Lücken finden: `vidiq_social_post_list` (ko
 3. `vidiq_outliers` mit `contentType:"short"`, `language:"de"`, `keyword:"quiz"`, `publishedWithin:"thisMonth"`, `limit:15`. Ziel: Welche Quiz-Themen gehen gerade im deutschsprachigen Raum über den Durchschnitt?
 4. Optional bei Gleichstand: `vidiq_keyword_research` (`mode:"research"`, `country:"DE"`) für 2 Kandidaten-Themen.
 
-**Kernserien** laut Kanal-Analyse: Tier (meiste Abos), Körper, Physik/Wissen, Allgemeinwissen „Nur 3 % …“, 60er. Flaggen, Männer/Frauen und Witze nur zur Abwechslung. Höchstens 1–2 Shorts pro Tag.
+**Kernserien** laut Kanal-Analyse: Tier (meiste Abos), Körper, Physik/Wissen, Allgemeinwissen „Nur 3 % …“, 60er. Flaggen, Männer/Frauen und Witze nur zur Abwechslung. **Frequenz-Test ab 07.12.2026: genau 1 Short pro Tag.** Ist für den Tag schon einer eingeplant, Marco darauf hinweisen. Am 21.12.2026 mit vidIQ auswerten (Aufrufe, Wiedergabe in Prozent, Abos pro Short) und mit 19.–22.11. (3–5 pro Tag) vergleichen.
 
 **Entscheidung** (kurz begründen, 2–3 Sätze, kommt in den Bericht):
 - ~50 % eigene Performance der Serie, ~30 % Trend aus den Outliers, ~20 % Abwechslung (nicht dieselbe Serie wie am Vortag oder am selben Tag).
