@@ -1,0 +1,120 @@
+{
+ "thema": "Männerquiz für Frauen Teil 2",
+ "teil": 2,
+ "haken": "Frauen, schafft ihr 5/5?",
+ "chip": "FRAGE",
+ "farben": {
+  "oben": [
+   40,
+   95,
+   170
+  ],
+  "unten": [
+   10,
+   22,
+   55
+  ],
+  "akzent": [
+   255,
+   214,
+   0
+  ]
+ },
+ "outro_banner": [
+  "Wie viele hattest du?",
+  "Kommentieren & abonnieren!",
+  "1f514"
+ ],
+ "fragen": [
+  {
+   "frage": "Wie viele Punkte gibt es für einen Bundesliga-Sieg?",
+   "antworten": [
+    "1 Punkt",
+    "2 Punkte",
+    "3 Punkte"
+   ],
+   "richtig": 2,
+   "bild": "1f3c6",
+   "kurz": "Punkte pro Sieg",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Wofür braucht man einen Wagenheber?",
+   "antworten": [
+    "Auto anheben",
+    "Reifen aufpumpen",
+    "Motor starten"
+   ],
+   "richtig": 0,
+   "bild": "1f697",
+   "kurz": "Wagenheber",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Aus wie vielen Metern schießt man einen Elfmeter?",
+   "antworten": [
+    "9 Meter",
+    "11 Meter",
+    "16 Meter"
+   ],
+   "richtig": 1,
+   "bild": "26bd",
+   "kurz": "Elfmeter",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Wie heißt die Schraube mit Stern im Kopf?",
+   "antworten": [
+    "Torx",
+    "Schlitz",
+    "Inbus"
+   ],
+   "richtig": 0,
+   "bild": "1f529",
+   "kurz": "Schraubenkopf",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Was ist ein Doppelpass im Fußball?",
+   "antworten": [
+    "Zwei Tore",
+    "Zwei Gelbe",
+    "Pass hin & zurück"
+   ],
+   "richtig": 2,
+   "bild": "1f945",
+   "kurz": "Doppelpass",
+   "haken_bei": 0.5
+  }
+ ],
+ "thumbnail": {
+  "zeile1": "MÄNNERQUIZ",
+  "zeile2": "FÜR FRAUEN!",
+  "badge": "5 FRAGEN",
+  "strahlen": [
+   [
+    60,
+    130,
+    230
+   ],
+   [
+    15,
+    35,
+    100
+   ]
+  ],
+  "held": "1f469",
+  "explosion": true,
+  "sticker": [
+   "26bd",
+   "1f529",
+   "1f697",
+   "1f3c6"
+  ],
+  "badge_farbe": [
+   230,
+   40,
+   50
+  ]
+ }
+}

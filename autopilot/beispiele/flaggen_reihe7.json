@@ -1,0 +1,71 @@
+{
+ "thema": "Flaggen-Reihe Teil 7",
+ "teil": 7,
+ "haken": "Nur 3 % schaffen 3/3!",
+ "hinweis": "Auflösung am Ende!",
+ "farben": {
+  "oben": [
+   30,
+   60,
+   140
+  ],
+  "unten": [
+   8,
+   18,
+   50
+  ],
+  "akzent": [
+   255,
+   214,
+   0
+  ]
+ },
+ "outro_banner": [
+  "Jetzt abonnieren!",
+  "Teil 8 kommt bald – Glocke an!",
+  "1f514"
+ ],
+ "fragen": [
+  {
+   "frage": "Welches Land hat diese Flagge?",
+   "antworten": [
+    "Italien",
+    "Russland",
+    "Frankreich"
+   ],
+   "richtig": 2,
+   "bild": "1f3f3",
+   "kurz": "Flagge 1",
+   "haken_bei": 0.9
+  },
+  {
+   "frage": "Und zu welchem Land gehört diese?",
+   "antworten": [
+    "Luxemburg",
+    "Niederlande",
+    "Kroatien"
+   ],
+   "richtig": 0,
+   "bild": "1f3f3",
+   "kurz": "Flagge 2",
+   "haken_bei": 0.95
+  },
+  {
+   "frage": "Welches Land ist das?",
+   "antworten": [
+    "Moldau",
+    "Tschad",
+    "Andorra"
+   ],
+   "richtig": 1,
+   "bild": "1f3f3",
+   "kurz": "Flagge 3",
+   "haken_bei": 0.95
+  }
+ ],
+ "aufl_banner": [
+  "Abonnieren nicht vergessen!",
+  "Gleich kommt die Auflösung",
+  "1f514"
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "thema": "60er-Quiz Teil 1",
+ "teil": 1,
+ "haken": "Nur 3 % schaffen 5/5!",
+ "farben": {
+  "oben": [
+   205,
+   95,
+   35
+  ],
+  "unten": [
+   55,
+   20,
+   8
+  ],
+  "akzent": [
+   255,
+   214,
+   0
+  ]
+ },
+ "outro_banner": [
+  "Wie viele hattest du?",
+  "Kommentieren & abonnieren!",
+  "1f514"
+ ],
+ "fragen": [
+  {
+   "frage": "Wer betrat 1969 als Erster den Mond?",
+   "antworten": [
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "Juri Gagarin"
+   ],
+   "richtig": 0,
+   "bild": "1f680",
+   "kurz": "Mondlandung",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Aus welcher Stadt kamen die Beatles?",
+   "antworten": [
+    "London",
+    "Manchester",
+    "Liverpool"
+   ],
+   "richtig": 2,
+   "bild": "1f3b8",
+   "kurz": "Beatles",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "In welchem Jahr wurde die Berliner Mauer gebaut?",
+   "antworten": [
+    "1958",
+    "1961",
+    "1965"
+   ],
+   "richtig": 1,
+   "bild": "1f9f1",
+   "kurz": "Mauerbau",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Wer wurde 1966 Fußball-Weltmeister?",
+   "antworten": [
+    "Deutschland",
+    "Brasilien",
+    "England"
+   ],
+   "richtig": 2,
+   "bild": "26bd",
+   "kurz": "WM 1966",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Wann kam der erste James-Bond-Film ins Kino?",
+   "antworten": [
+    "1962",
+    "1958",
+    "1967"
+   ],
+   "richtig": 0,
+   "bild": "1f3ac",
+   "kurz": "James Bond",
+   "haken_bei": 0.5
+  }
+ ],
+ "thumbnail": {
+  "zeile1": "60er-QUIZ",
+  "zeile2": "WISSEN SIE NOCH?",
+  "badge": "5 FRAGEN",
+  "strahlen": [
+   [
+    245,
+    150,
+    50
+   ],
+   [
+    120,
+    45,
+    10
+   ]
+  ],
+  "held": "1f9d3",
+  "explosion": true,
+  "sticker": [
+   "1f3b8",
+   "1f680",
+   "1f4fb",
+   "1f3ac"
+  ],
+  "badge_farbe": [
+   0,
+   120,
+   120
+  ]
+ }
+}

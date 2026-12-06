@@ -1,0 +1,24 @@
+{
+ "_info": "Beste Upload-Zeiten für Quizy4 (Ortszeit Europe/Berlin). Quelle: vidIQ subscriber_insights (Abonnenten-Aktivität) Ende Nov. 2026 + Marcos Wünsche. Monatlich mit vidiq_subscriber_insights (timezoneOffset +01:00) auffrischen und hier eintragen. Zwei Shorts am selben Tag: mind. 2 Stunden Abstand. Die Uhrzeit immer auf :15/:45 o. ä. legen statt volle Stunde.",
+ "standard": {
+  "Mo": "16:45",
+  "Di": "16:45",
+  "Mi": "16:45",
+  "Do": "16:45",
+  "Fr": "16:45",
+  "Sa": "17:45",
+  "So": "11:45"
+ },
+ "vormittag": {
+  "_info": "Wenn Marco 'Vormittag' sagt oder für Flaggen-Quiz (seine Wunschzeit 08:00).",
+  "Mo": "10:45", "Di": "10:00", "Mi": "10:00", "Do": "10:00", "Fr": "10:00", "Sa": "10:45", "So": "10:45"
+ },
+ "serien_wunsch": {
+  "flaggen": "08:00"
+ },
+ "messdaten": {
+  "Mo": "Aktivität 15–18 Uhr, Spitze 17 Uhr",
+  "Sa": "Spitze um 18 Uhr",
+  "So": "Spitze 11–12 Uhr"
+ }
+}

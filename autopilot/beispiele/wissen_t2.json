@@ -1,0 +1,119 @@
+{
+ "thema": "Wissenschafts-Quiz Teil 2",
+ "teil": 2,
+ "haken": "Nur 3 % schaffen 5/5!",
+ "farben": {
+  "oben": [
+   70,
+   45,
+   160
+  ],
+  "unten": [
+   14,
+   8,
+   50
+  ],
+  "akzent": [
+   255,
+   214,
+   0
+  ]
+ },
+ "outro_banner": [
+  "Wie viele hattest du?",
+  "Kommentieren & abonnieren!",
+  "1f514"
+ ],
+ "fragen": [
+  {
+   "frage": "Welches Gas nehmen Pflanzen zum Wachsen aus der Luft auf?",
+   "antworten": [
+    "Sauerstoff",
+    "Kohlendioxid",
+    "Stickstoff"
+   ],
+   "richtig": 1,
+   "bild": "1f331",
+   "kurz": "Pflanzen",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Wie lautet das chemische Zeichen für Gold?",
+   "antworten": [
+    "Go",
+    "Gd",
+    "Au"
+   ],
+   "richtig": 2,
+   "bild": "1f947",
+   "kurz": "Gold",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Wie schnell ist Licht ungefähr?",
+   "antworten": [
+    "300.000 km/s",
+    "30.000 km/s",
+    "3.000 km/s"
+   ],
+   "richtig": 0,
+   "bild": "1f4a1",
+   "kurz": "Licht",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Welcher Planet ist der heißeste in unserem Sonnensystem?",
+   "antworten": [
+    "Merkur",
+    "Venus",
+    "Mars"
+   ],
+   "richtig": 1,
+   "bild": "1fa90",
+   "kurz": "Heißester Planet",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Welche Farbe hat die Sonne in Wahrheit?",
+   "antworten": [
+    "Weiß",
+    "Gelb",
+    "Orange"
+   ],
+   "richtig": 0,
+   "bild": "2600",
+   "kurz": "Farbe der Sonne",
+   "haken_bei": 0.5
+  }
+ ],
+ "thumbnail": {
+  "zeile1": "NUR 3 %",
+  "zeile2": "SCHAFFEN 5/5!",
+  "badge": "WISSENSCHAFT 2",
+  "strahlen": [
+   [
+    110,
+    70,
+    220
+   ],
+   [
+    30,
+    15,
+    90
+   ]
+  ],
+  "held": "1f92f",
+  "explosion": true,
+  "sticker": [
+   "1fa90",
+   "1f947",
+   "1f331",
+   "2600"
+  ],
+  "badge_farbe": [
+   230,
+   40,
+   50
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "_info": "Serien-Register für den Autopiloten. Nach JEDEM Upload aktualisieren (letzter_teil, zuletzt, verwendet). 'verwendet' = Inhalte, die nicht wiederholt werden dürfen. 'werbung' = ob die Quizbuch-Werbung zum Publikum passt.",
+ "buch": {
+  "titel": "Wissen Sie noch? Das große 60er-Quiz",
+  "link": "https://www.amazon.de/dp/B0HSWSGS3J",
+  "beschreibung_block": "📖 Unser Quizbuch „Wissen Sie noch? Das große 60er-Quiz“ (Großdruck) – 40 Quizfragen, Wortsuchen & Schlager-Rätsel, das perfekte Geschenk für Oma & Opa:\n👉 https://www.amazon.de/dp/B0HSWSGS3J"
+ },
+ "reihen": {
+  "flaggen": {
+   "art": "flaggen", "fragen": 3, "sofort": false, "letzter_teil": 7, "zuletzt": "2026-12-08", "werbung": true,
+   "farben": {"oben": [30, 60, 140], "unten": [8, 18, 50]}, "musik": "spannung", "musik_pegel": 0.4, "tempo_aufl": 1.2,
+   "hook": "Nur 3 % schaffen 3/3!", "hinweis": "Auflösung am Ende!",
+   "titel_muster": "Erkennst du diese 3 Flaggen? 🚩 Teil <N> #quiz #flaggen #shorts",
+   "stimme_wiederverwenden": "q0–q2 bleiben gleich (aus vorherigem Job kopieren); neu: aufl, r0–r2, outro",
+   "hinweise": "Nur einfache Trikoloren (FLAGS in engine/flaggen.py, ggf. ergänzen). Keine fast identischen Falschantworten (Tschad≠Rumänien). Outro sagt 'Teil <N+1> kommt bald'.",
+   "verwendet": ["Irland", "Belgien", "Estland", "Ungarn", "Litauen", "Mali", "Bulgarien", "Rumänien", "Guinea", "Österreich", "Peru", "Gabun", "Niederlande", "Nigeria", "Elfenbeinküste", "Italien", "Armenien", "Sierra Leone", "Deutschland", "Russland", "Jemen", "Frankreich", "Luxemburg", "Tschad"]
+  },
+  "60er": {
+   "art": "emoji", "fragen": 5, "sofort": true, "letzter_teil": 1, "zuletzt": "2026-12-08", "werbung": true,
+   "farben": {"oben": [205, 95, 35], "unten": [55, 20, 8], "thumb": [235, 140, 60]}, "musik": null, "musik_pegel": 0.35,
+   "hook": "Nur 3 % schaffen 5/5!",
+   "thumbnail": {"zeile1": "60er-QUIZ", "zeile2": "WISSEN SIE NOCH?", "badge": "5 FRAGEN", "held": "1f9d3", "badge_farbe": [0, 120, 120], "strahlen": [[245, 150, 50], [120, 45, 10]]},
+   "titel_muster": "📻 Wissen Sie noch? Das große 60er-Quiz – schaffst du 5/5?",
+   "hinweise": "Passt am besten zum Buch. Jahreszahlen im Sprechertext ausschreiben. Frühere '60er-Kenner' Teil 1/2 (Nov.) hatten je ~1.000 Aufrufe.",
+   "verwendet": ["Mondlandung Armstrong", "Beatles Liverpool", "Mauerbau 1961", "WM 1966 England/Wembley", "erster Bond-Film 1962"]
+  },
+  "wissenschaft": {
+   "art": "emoji", "fragen": 5, "sofort": true, "letzter_teil": 2, "zuletzt": "2026-12-06", "werbung": true,
+   "farben": {"oben": [70, 45, 160], "unten": [14, 8, 50], "thumb": [90, 60, 190]}, "musik": "spannung", "musik_pegel": 0.35,
+   "hook": "Nur 3 % schaffen 5/5!",
+   "thumbnail": {"zeile1": "NUR 3 %", "zeile2": "SCHAFFEN 5/5!", "badge": "WISSENSCHAFT <N>", "held": "1f92f", "strahlen": [[110, 70, 220], [30, 15, 90]]},
+   "titel_muster": "🔬 Nur 3 % schaffen 5/5! Wissenschafts-Quiz (Teil <N>)",
+   "hinweise": "r-Clips = Antwort + 1 Fakt-Satz (~80 s ohne Werbung).",
+   "verwendet": ["Quecksilber flüssig", "Luft 21 % Sauerstoff", "Diamant Kohlenstoff", "flüssiger Sauerstoff blau", "Wasserstoff häufigstes Element", "Pflanzen CO2", "Gold Au", "Lichtgeschwindigkeit", "Venus heißester Planet", "Sonne weiß"]
+  },
+  "physik": {
+   "art": "emoji", "fragen": 5, "sofort": true, "letzter_teil": 2, "zuletzt": "2026-11-27", "werbung": false,
+   "farben": {"oben": [70, 45, 160], "unten": [14, 8, 50], "thumb": [90, 60, 190]}, "musik": "spannung", "musik_pegel": 0.4,
+   "hook": "Nur 3 % schaffen 5/5!",
+   "verwendet": ["Hammer & Feder Vakuum", "Licht Mond-Erde 1 s", "-40 °C = -40 °F", "Mond 1/6 Gewicht", "Himmel blau Streuung", "Schall Stahl", "Wasser kocht Everest 70 °C", "blaue Sterne heißest"]
+  },
+  "tier": {
+   "art": "emoji", "fragen": 5, "sofort": true, "letzter_teil": 4, "zuletzt": "2026-11-27", "werbung": false,
+   "farben": {"oben": [40, 120, 70], "unten": [8, 40, 24], "thumb": [60, 150, 90]}, "musik": "spannung", "musik_pegel": 0.4,
+   "hook": "Nur 3 % schaffen 5/5!",
+   "titel_muster": "🐾 Nur echte Tier-Fans schaffen 5/5! (Teil <N>)",
+   "hinweise": "Stärkstes Format laut Projekt-Anleitung. Frage-Bild darf die Antwort nicht zeigen (bild = neutral, bild_aufl = Lösung).",
+   "verwendet": ["Gepard", "Kolibri", "Oktopus-Herzen", "Eisbär-Haut", "Elefant trächtig", "Koala-Fingerabdrücke", "Flamingo-Farbe", "Bienenaugen", "Känguru rückwärts", "Pferd schläft stehend", "Schnecke Zähne", "Wombat-Würfelkot", "Giraffenzunge", "Riesenkalmar Augen", "Seeotter Händchen", "Krokodil Biss", "Zebrahaut", "Ziege Pupillen", "Eule 270°", "Pottwal Gehirn", "Schildkröte Kloakenatmung", "Wanderfalke", "Grönlandhai Alter", "Schnabeltier Eier", "Seepferdchen-Männchen", "Nashorn-Horn Keratin", "Hummer blaues Blut", "Bärtierchen im All"]
+  },
+  "maennerquiz": {
+   "art": "emoji", "fragen": 5, "sofort": true, "letzter_teil": 2, "zuletzt": "2026-12-07", "werbung": false,
+   "farben": {"oben": [40, 95, 170], "unten": [10, 22, 55], "thumb": [60, 120, 200]}, "musik": null, "musik_pegel": 0.4, "tempo_aufl": 1.15,
+   "hook": "Frauen, schafft ihr 5/5?",
+   "thumbnail": {"zeile1": "MÄNNERQUIZ", "zeile2": "FÜR FRAUEN!", "badge": "5 FRAGEN", "held": "1f469", "badge_farbe": [230, 40, 50], "strahlen": [[60, 130, 230], [15, 35, 100]]},
+   "titel_muster": "⚽ Männerquiz für Frauen – schafft ihr 5/5?",
+   "hinweise": "Augenzwinkernd, nicht abwertend. Outro: '…schick das Quiz einem Mann zum Testen! Schaffst du alle fünf?'",
+   "verwendet": ["11 Spieler", "Drehzahlmesser", "90 Minuten", "PS Pferdestärke", "Hattrick", "3 Punkte Sieg", "Wagenheber", "Elfmeter 11 m", "Torx", "Doppelpass"]
+  },
+  "frauenquiz": {
+   "art": "emoji", "fragen": 5, "sofort": true, "letzter_teil": 1, "zuletzt": "2026-11-30", "werbung": false,
+   "farben": {"oben": [190, 55, 120], "unten": [55, 10, 40], "thumb": [215, 90, 150]}, "musik": null, "musik_pegel": 0.4, "tempo_aufl": 1.15,
+   "hook": "Männer, schafft ihr 5/5?",
+   "thumbnail": {"zeile1": "FRAUENQUIZ", "zeile2": "FÜR MÄNNER!", "badge": "5 FRAGEN", "held": "1f914", "strahlen": [[230, 90, 160], [110, 20, 70]]},
+   "verwendet": ["Clutch", "Wimpernzange", "French Manicure", "Balayage", "Tereschkowa"]
+  },
+  "koerper": {
+   "art": "emoji", "fragen": 5, "sofort": true, "letzter_teil": 2, "zuletzt": "2026-11-25", "werbung": true,
+   "farben": {"oben": [175, 40, 60], "unten": [45, 8, 18], "thumb": [175, 40, 60]}, "musik": "spannung", "musik_pegel": 0.4,
+   "hook": "Nur 3 % schaffen 5/5!",
+   "hinweise": "vidIQ-Titelscore: Frage im Titel (77) schlug 'Nur 3 %…' (73).",
+   "verwendet": ["206 Knochen", "Haut größtes Organ", "Ohr kleinster Knochen", "Leber wächst nach", "Gehirn 1,3 kg", "Oberschenkel längster Knochen", "2 Lungenflügel", "0 negativ", "60 % Wasser", "32 Zähne", "4 Herzkammern", "Blut nicht blau", "Zungenbein", "Zahnschmelz", "Gesäßmuskel", "Gehirn ohne Schmerz"]
+  }
+ }
+}
