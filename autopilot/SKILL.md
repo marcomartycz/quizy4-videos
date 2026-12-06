@@ -31,6 +31,8 @@ Bisher geplante Uploads ansehen und Lücken finden: `vidiq_social_post_list` (ko
 3. `vidiq_outliers` mit `contentType:"short"`, `language:"de"`, `keyword:"quiz"`, `publishedWithin:"thisMonth"`, `limit:15`. Ziel: Welche Quiz-Themen gehen gerade im deutschsprachigen Raum über den Durchschnitt?
 4. Optional bei Gleichstand: `vidiq_keyword_research` (`mode:"research"`, `country:"DE"`) für 2 Kandidaten-Themen.
 
+**Kernserien** laut Kanal-Analyse: Tier (meiste Abos), Körper, Physik/Wissen, Allgemeinwissen „Nur 3 % …“, 60er. Flaggen, Männer/Frauen und Witze nur zur Abwechslung. Höchstens 1–2 Shorts pro Tag.
+
 **Entscheidung** (kurz begründen, 2–3 Sätze, kommt in den Bericht):
 - ~50 % eigene Performance der Serie, ~30 % Trend aus den Outliers, ~20 % Abwechslung (nicht dieselbe Serie wie am Vortag oder am selben Tag).
 - Wochentag: Am Wochenende eher leichte Unterhaltung (Tier, Männer/Frauen, 60er). Unter der Woche Wissen (Wissenschaft, Körper, Flaggen).
@@ -38,7 +40,7 @@ Bisher geplante Uploads ansehen und Lücken finden: `vidiq_social_post_list` (ko
 - Nur Formate, die `make_short.py` kann: `art:"emoji"` (Emoji-Szene je Frage) oder `art:"flaggen"` (einfache Trikoloren).
 
 ## Schritt 3 – Werbung ja/nein und Uhrzeit
-- **Quizbuch-Werbung**, wenn `reihen.json → werbung: true`: 60er, Wissenschaft, Flaggen, Körper und andere Themen für ältere Zuschauer. Nicht bei Männer-/Frauenquiz und Tier-Quiz. Höchstens bei jedem zweiten Short eines Tages bzw. nicht an zwei aufeinanderfolgenden Uploads derselben Serie.
+- **Quizbuch-Werbung**, wenn `reihen.json → werbung: true`: 60er, Allgemeinwissen, Wissenschaft, Körper und andere Themen für ältere Zuschauer. Nicht bei Tier-, Männer-, Frauen- oder Witz-Shorts. Die Werbung höchstens 5 s lang halten. Der aktuelle Werbe-Clip dauert 12 s; bis ein kürzerer Clip existiert, einen neuen Ein-Satz-Clip mit Elli erzeugen, z. B. „[warmly] Mehr Rätsel gibt's in unserem Quizbuch – Wissen Sie noch? – bei Amazon!“. Höchstens bei jedem zweiten Short eines Tages bzw. nicht an zwei aufeinanderfolgenden Uploads derselben Serie.
 - **Uhrzeit** aus `zeiten.json`: `serien_wunsch` vor `vormittag` (wenn Marco „Vormittag“ sagt) vor `standard`. In UTC umrechnen (Winter: MEZ = UTC+1, Sommer: MESZ = UTC+2).
 - Einmal im Monat (Datum in `zeiten.json → _info` vermerken): `vidiq_subscriber_insights` mit `timezoneOffset:"+01:00"` und die Zeiten aktualisieren.
 
@@ -49,7 +51,9 @@ Regeln (Marcos Projekt-Vorgaben):
 - Frage ≤ 8 Wörter. Antworten ≤ 3 Wörter.
 - **Nur eindeutige, überprüfbare Fakten.** Nichts aus `verwendet` wiederholen. Bei Zweifel an einer Zahl: andere Frage nehmen.
 - Szenen-Emoji (`bild`) darf die Antwort **nicht** verraten. Lösungsbild separat in `bild_aufl`.
-- Antwort sofort (`sofort: true`): r-Clip = „[excited] B, Liverpool! [warmly] <1 kurzer Fakt>.“
+- **Ziel-Länge 25–35 s, nie über 40 s** (Kanal-Analyse 06.12.2026: kurze Shorts 70–96 % Wiedergabe, lange 33–44 %).
+- Antwort sofort (`sofort: true`): r-Clip nennt NUR die Lösung, ohne Fakt-Satz: „[excited] B, Liverpool!“
+- Bei der letzten Frage vor der Lösung zum Kommentieren auffordern: „Schreib A, B oder C in die Kommentare!“ (im q-Clip der letzten Frage).
 - Flaggen (`sofort: false`): Auflösung am Ende. q0–q2 aus dem vorigen Flaggen-Job kopieren, neu sind aufl, r0–r2 und outro.
 - Outro endet loopfähig: „[warmly] Wie viele hattest du? Schreib's in die Kommentare und abonnier für mehr! [playful] Schaffst du alle fünf?“ (ggf. serienspezifisch, siehe `hinweise`).
 - Jahreszahlen im Sprechertext ausschreiben („neunzehnhunderteinundsechzig“). Im Bildtext bleiben Ziffern.
