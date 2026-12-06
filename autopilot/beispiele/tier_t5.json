@@ -1,0 +1,124 @@
+{
+ "thema": "Tier-Quiz Teil 5",
+ "teil": 5,
+ "haken": "Nur 3 % schaffen 5/5!",
+ "farben": {
+  "oben": [
+   40,
+   120,
+   70
+  ],
+  "unten": [
+   8,
+   40,
+   24
+  ],
+  "akzent": [
+   255,
+   214,
+   0
+  ]
+ },
+ "outro_banner": [
+  "Wie viele hattest du?",
+  "Kommentieren & abonnieren!",
+  "1f514"
+ ],
+ "fragen": [
+  {
+   "frage": "Welches Tier ist das größte der Welt?",
+   "antworten": [
+    "Elefant",
+    "Blauwal",
+    "Walhai"
+   ],
+   "richtig": 1,
+   "bild": "1f30a",
+   "bild_aufl": "1f40b",
+   "kurz": "Größtes Tier",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Wie viele Beine hat eine Spinne?",
+   "antworten": [
+    "6",
+    "10",
+    "8"
+   ],
+   "richtig": 2,
+   "bild": "1f440",
+   "bild_aufl": "1f577",
+   "kurz": "Spinnenbeine",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Welches Säugetier kann wirklich fliegen?",
+   "antworten": [
+    "Fledermaus",
+    "Flughörnchen",
+    "Gleitbeutler"
+   ],
+   "richtig": 0,
+   "bild": "1f30c",
+   "bild_aufl": "1f987",
+   "kurz": "Fliegendes Säugetier",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Welcher Vogel legt die größten Eier?",
+   "antworten": [
+    "Emu",
+    "Strauß",
+    "Pinguin"
+   ],
+   "richtig": 1,
+   "bild": "1f95a",
+   "bild_aufl": "1fab6",
+   "kurz": "Größte Eier",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Wie schlafen Delfine?",
+   "antworten": [
+    "Halbes Gehirn wach",
+    "Gar nicht",
+    "Am Meeresgrund"
+   ],
+   "richtig": 0,
+   "bild": "1f6cc",
+   "bild_aufl": "1f42c",
+   "kurz": "Delfin-Schlaf",
+   "haken_bei": 0.5
+  }
+ ],
+ "thumbnail": {
+  "zeile1": "NUR ECHTE",
+  "zeile2": "TIER-FANS 5/5!",
+  "badge": "TIER-QUIZ 5",
+  "strahlen": [
+   [
+    70,
+    170,
+    100
+   ],
+   [
+    15,
+    60,
+    35
+   ]
+  ],
+  "held": "1f92f",
+  "explosion": true,
+  "sticker": [
+   "1f42c",
+   "1f987",
+   "1f40b",
+   "1f577"
+  ],
+  "badge_farbe": [
+   230,
+   40,
+   50
+  ]
+ }
+}

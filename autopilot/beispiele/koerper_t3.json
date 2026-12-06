@@ -1,0 +1,121 @@
+{
+ "thema": "Körper-Quiz Teil 3",
+ "teil": 3,
+ "haken": "Nur 3 % schaffen 5/5!",
+ "farben": {
+  "oben": [
+   175,
+   40,
+   60
+  ],
+  "unten": [
+   45,
+   8,
+   18
+  ],
+  "akzent": [
+   255,
+   214,
+   0
+  ]
+ },
+ "outro_banner": [
+  "Wie viele hattest du?",
+  "Kommentieren & abonnieren!",
+  "1f514"
+ ],
+ "fragen": [
+  {
+   "frage": "Welches Vitamin bildet die Haut mit Sonnenlicht?",
+   "antworten": [
+    "Vitamin C",
+    "Vitamin D",
+    "Vitamin A"
+   ],
+   "richtig": 1,
+   "bild": "2600",
+   "kurz": "Sonnen-Vitamin",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Wie viele Rippenpaare hat der Mensch?",
+   "antworten": [
+    "10",
+    "14",
+    "12"
+   ],
+   "richtig": 2,
+   "bild": "1f9cd",
+   "bild_aufl": "1f9b4",
+   "kurz": "Rippen",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Welches Organ bildet das Insulin?",
+   "antworten": [
+    "Bauchspeicheldrüse",
+    "Leber",
+    "Milz"
+   ],
+   "richtig": 0,
+   "bild": "1f9ea",
+   "kurz": "Insulin",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Wie viel Blut hat ein Erwachsener?",
+   "antworten": [
+    "ca. 2 Liter",
+    "ca. 5 Liter",
+    "ca. 10 Liter"
+   ],
+   "richtig": 1,
+   "bild": "1fa78",
+   "kurz": "Blutmenge",
+   "haken_bei": 0.5
+  },
+  {
+   "frage": "Wie oft schlägt dein Herz am Tag?",
+   "antworten": [
+    "ca. 100.000",
+    "ca. 10.000",
+    "ca. 1 Million"
+   ],
+   "richtig": 0,
+   "bild": "23f1",
+   "bild_aufl": "2764",
+   "kurz": "Herzschläge",
+   "haken_bei": 0.5
+  }
+ ],
+ "thumbnail": {
+  "zeile1": "KENNST DU",
+  "zeile2": "DEINEN KÖRPER?",
+  "badge": "KÖRPER 3",
+  "strahlen": [
+   [
+    255,
+    60,
+    90
+   ],
+   [
+    120,
+    0,
+    40
+   ]
+  ],
+  "held": "1f631",
+  "explosion": false,
+  "sticker": [
+   "2764",
+   "1f9b4",
+   "1fa78",
+   "1f9e0"
+  ],
+  "badge_farbe": [
+   0,
+   150,
+   150
+  ]
+ }
+}
