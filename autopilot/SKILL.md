@@ -1,6 +1,6 @@
 ---
 name: quizy4-autopilot
-description: Erstellt und veröffentlicht vollautomatisch ein deutsches Quiz-Short für Marcos YouTube-Kanal Quizy4. Verwenden, wenn Marco schreibt „erstelle mir für <Tag> einen passenden Short (und lade ihn hoch)“, „Short für morgen“, „Shorts für die nächste Woche“ o. ä. Wählt das Thema per vidIQ-Analyse, schreibt die Fragen, erzeugt Ellis Stimme (ElevenLabs), rendert Video + Thumbnail, hängt bei passenden Themen die Quizbuch-Werbung an, optimiert Titel/Beschreibung/Tags/Thumbnail mit vidIQ und plant den Upload zur besten Uhrzeit.
+description: Erstellt und veröffentlicht vollautomatisch ein deutsches Quiz-Short für Marcos YouTube-Kanal Quizy4. Verwenden, wenn Marco schreibt „erstelle mir für Tag X einen passenden Short (und lade ihn hoch)“, „Short für morgen“, „Shorts für die nächste Woche“ o. ä. Wählt das Thema per vidIQ-Analyse, schreibt die Fragen, erzeugt Ellis Stimme (ElevenLabs), rendert Video + Thumbnail, hängt bei passenden Themen die Quizbuch-Werbung an, optimiert Titel/Beschreibung/Tags/Thumbnail mit vidIQ und plant den Upload zur besten Uhrzeit.
 ---
 
 # Quizy4-Autopilot
