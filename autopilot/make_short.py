@@ -77,8 +77,10 @@ def main():
 
     # 6) Quizbuch-Werbung anhängen
     if spec.get("werbung"):
+        wb = os.path.join(st, "werbung.mp3")  # eigener kurzer Werbe-Clip (≤ 5 s), sonst Standard
+        if not os.path.exists(wb): wb = os.path.join(ASSETS, "buch_werbung.mp3")
         run(["python3", os.path.join(ENGINE, "buch_werbung.py"), video, os.path.join(ASSETS, "buch_werbebild.png"),
-             os.path.join(ASSETS, "buch_werbung.mp3"), f"{name}-Buch.mp4"], job)
+             wb, f"{name}-Buch.mp4"], job)
         video = os.path.join(job, f"{name}-Buch.mp4")
 
     # 7) Vorschau-Kontaktbogen (zum Prüfen mit Read)
